@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Galeria</title>
+  </head>
+  <body>
+    <div class="title">
+      <h1>Minha Galeria de imagens</h1>
+      <p>Clique em uma imagem par ampliá-la</p>
+    </div>
+    <div class="galeria">
+      <img
+        id="myImg1"
+        src="https://cdn.pixabay.com/photo/2023/11/05/02/07/ai-generated-8366100_1280.jpg"
+        alt="Desenvolvedor Web"
+      />
+      <img
+        id="myImg2"
+        src="https://cdn.pixabay.com/photo/2023/09/06/18/10/ai-generated-8237711_1280.jpg"
+        alt="Desenvolvedor Web"
+      />
+      <img
+      id="myImg3"
+        src="https://cdn.pixabay.com/photo/2016/11/19/14/00/code-1839406_1280.jpg"
+        alt="Desenvolvedor Web"
+      />
+      <img
+      id="myImg4"
+        src="https://cdn.pixabay.com/photo/2021/08/04/13/06/software-developer-6521720_1280.jpg"
+        alt="Desenvolvedor Web"
+      />
+      <img
+      id="myImg5"
+        src="https://cdn.pixabay.com/photo/2024/07/14/08/38/ai-generated-8893956_1280.jpg"
+        alt="Desenvolvedor Web"
+      />
+      <img
+      id="myImg6"
+        src="https://cdn.pixabay.com/photo/2024/12/03/08/08/ai-generated-9241538_1280.jpg"
+        alt="Desenvolvedor Web"
+      />
+      <img
+      id="myImg7"
+        src="https://cdn.pixabay.com/photo/2024/03/22/12/49/ai-generated-8649646_1280.jpg"
+        alt="Desenvolvedor Web"
+      />
+      <img
+      id="myImg8"
+        src="https://cdn.pixabay.com/photo/2020/01/12/13/22/photoshop-4759955_1280.jpg"
+        alt="Desenvolvedor Web"
+      />
+      <img
+      id="myImg9"
+        src="https://cdn.pixabay.com/photo/2024/05/21/19/58/code-8779057_1280.jpg"
+        alt="Desenvolvedor Web"
+      />
+      <img
+      id="myImg10"
+        src="https://cdn.pixabay.com/photo/2024/06/21/10/50/ai-generated-8844135_1280.png"
+        alt="Desenvolvedor Web"
+      />
+      <img
+      id="myImg11"
+        src="https://cdn.pixabay.com/photo/2021/01/31/15/29/robot-5967512_1280.jpg"
+        alt="Desenvolvedor Web"
+      />
+    </div>
+    <div id="myModal" class="modal">
+      <span class="close">&times;</span>
+      <img class="modal-content" id="img01" />
+      <div id="caption"></div>
+    </div>
+    <script>
+      var modal = document.getElementById("myModal");
+      var img = document.getElementById("myImg1");
+      var img2 = document.getElementById("myImg2");
+      var img3 = document.getElementById("myImg3");
+      var modalImg = document.getElementById("img01");
+      var captionText = document.getElementById("caption");
+      img.onclick = function () {
+        modal.style.display = "block";
+        modalImg.src = this.src;
+        captionText.innerHTML = this.alt;
+      };
+      img2.onclick = function () {
+        modal.style.display = "block";
+        modalImg.src = this.src;
+        captionText.innerHTML = this.alt;
+      };    
+            img3.onclick = function () {
+        modal.style.display = "block";
+        modalImg.src = this.src;
+        captionText.innerHTML = this.alt;
+      };    
+      var span = document.getElementsByClassName("close")[0];
+      span.onclick = function () {
+        modal.style.display = "none";
+      };
+    </script>
+  </body>
+</html>
